@@ -1,0 +1,20 @@
+# surprise-2026-03-29 - LinkBio: Personal Link Landing Page
+
+**Spec:**
+- Personal "link in bio" landing page - simple landing to showcase his social links
+- Single page with configurable links (name + URL)
+- Admin page to add/edit/delete links
+- Clean, minimal design with avatar and bio
+- Data stored in simple JSON file (no DB needed)
+
+**MVP Features (1-3 only):**
+1. Public landing page showing avatar, bio, and list of links
+2. Simple /admin page to manage links (add/edit/delete)
+3. JSON-based data storage (links.json)
+
+**Tech Stack:**
+- Next.js + Tailwind CSS
+- No auth needed for MVP (or simple password protection)
+- Deploy to Vercel
+
+**Timeline:** Ship by morning (Mar 29)
